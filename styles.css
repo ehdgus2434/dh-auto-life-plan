@@ -530,7 +530,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .field-hint { font-size: 12px; color: #7A8AA0; }
 .qform > .btn { margin-top: 20px; }
 .qform .fnote { margin-top: 14px; font-size: 12px; color: #7A8AA0; text-align: center; line-height: 1.6; }
-.qm-dyn { display: contents; }
+.qm-dyn { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px 16px; margin-bottom: 14px; }
+.qm-dyn:empty { display: none; }
+#qm-form > .field { margin-bottom: 14px; }
+#qm-form > .fgrid { margin-top: 2px; }
 
 /* ---------- Receipt ---------- */
 .receipt { text-align: center; padding: 6px 0 2px; }
@@ -592,7 +595,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .dock button svg { color: #4D8BFF; }
 
 /* ---------- Modals ---------- */
-.modal { border: 0; padding: 0; margin: auto; background: transparent; max-width: none; width: auto; color: var(--paper-ink); }
+.modal { border: 0; padding: 0; margin: auto; background: transparent; width: fit-content; max-width: none; max-height: none; color: var(--paper-ink); }
 .modal::backdrop { background: rgba(2, 6, 14, 0.78); backdrop-filter: blur(6px); }
 .modal-in {
   position: relative; width: min(640px, calc(100vw - 28px)); max-height: calc(100vh - 32px); overflow-y: auto;
@@ -625,7 +628,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hamb { display: flex; }
   .mnav {
     display: flex; flex-direction: column; position: fixed; left: 0; right: 0; top: 78px; bottom: 0; z-index: 99;
-    background: rgba(4, 9, 18, 0.98); padding: 14px 20px 40px; overflow-y: auto; border-top: 1px solid var(--line);
+    background: #040912; padding: 14px 20px 40px; overflow-y: auto; border-top: 1px solid var(--line);
   }
   .mnav[hidden] { display: none !important; }
   .mnav-list a { display: flex; align-items: center; gap: 14px; padding: 17px 6px; border-bottom: 1px solid var(--line); font-size: 18px; font-weight: 700; color: #E5EDF9; }
@@ -694,6 +697,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .divcard-lg { min-height: 340px; }
   .infra-grid { grid-template-columns: 1fr; }
   .fgrid { grid-template-columns: 1fr; }
+  .qm-dyn { grid-template-columns: 1fr; }
   .fgrid > .span-2, .fgrid > .span-1, .field.span-2, .field.span-1 { grid-column: span 1; }
   .formcard { border-radius: 20px; }
   .filterbar { padding: 14px; }

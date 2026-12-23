@@ -440,7 +440,9 @@
       rc._lead = lead;
       rc.innerHTML = receiptHTML(lead);
       rc.hidden = false;
-      rc.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "center" });
+      var hhRc = hd ? hd.offsetHeight : 0;
+      var rcTop = rc.getBoundingClientRect().top + window.pageYOffset - hhRc - 20;
+      window.scrollTo({ top: Math.max(0, rcTop), behavior: prefersReduced ? "auto" : "smooth" });
     });
 
     ["input", "change"].forEach(function (evt) {
