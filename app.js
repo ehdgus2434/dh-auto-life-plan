@@ -123,7 +123,7 @@
   var DOWN_FACTOR = { 0: 1.0, 30: 0.72 };
 
   function fmtWon(v) {
-    v = Math.round(v / 100) * 100;
+    v = Math.round(v);
     var man = Math.floor(v / 10000);
     var rest = v - man * 10000;
     if (rest === 0) return man + "만";
@@ -157,7 +157,7 @@
       card.classList.toggle("is-hidden", !show);
 
       var base = Number(card.getAttribute("data-base"));
-      var target = Math.round((base * TERM_FACTOR[rentState.term] * DOWN_FACTOR[rentState.down]) / 100) * 100;
+      var target = isDefault ? base : Math.round((base * TERM_FACTOR[rentState.term] * DOWN_FACTOR[rentState.down]) / 100) * 100;
       var priceEl = card.querySelector("[data-price]");
       if (priceEl) animatePrice(priceEl, target);
 
