@@ -206,9 +206,9 @@
     }
     var countEl = document.getElementById("rmode-count");
     if (countEl) {
-      countEl.textContent = matched === cards.length
-        ? "전체 " + cards.length + "종"
-        : "조건 충족 " + matched + "종 · 표시 " + shown + "종";
+      if (shown === cards.length) countEl.textContent = "전체 " + cards.length + "종";
+      else if (matched === shown) countEl.textContent = "조건 충족 " + matched + "종 · 표시 " + shown + "종";
+      else countEl.textContent = "전체 " + matched + "종 중 " + shown + "종 표시";
     }
 
     $$(".btab[data-brand]").forEach(function (btn) {
