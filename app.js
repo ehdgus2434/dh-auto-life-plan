@@ -118,7 +118,8 @@
   /* ========================================================================
      RENT — 필터 / 기간·초기비용 토글
      ======================================================================== */
-  var rentState = { seg: "all", term: 60, down: 0 };
+  var rentState = { brand: "all", seg: "all", term: 60, down: 0, q: "", expanded: false };
+  var RENT_POPULAR_LIMIT = 12;
   var TERM_FACTOR = { 36: 1.36, 48: 1.15, 60: 1.0 };
   var DOWN_FACTOR = { 0: 1.0, 30: 0.72 };
 
@@ -149,12 +150,34 @@
     requestAnimationFrame(step);
   }
 
+  function rentMatches(card, q) {
+    if (rentState.brand !== "all" && card.getAttribute("data-brand") !== rentState.brand) return false;
+    if (rentState.seg !== "all" && card.getAttribute("data-seg") !== rentState.seg) return false;
+    if (q) {
+      var hay = (card.getAttribute("data-search") || "") + " " + card.textContent.toLowerCase();
+      var tokens = q.split(/\s+/);
+      for (var i = 0; i < tokens.length; i++) {
+        if (tokens[i] && hay.indexOf(tokens[i]) === -1) return false;
+      }
+    }
+    return true;
+  }
+
   function applyRent() {
     var isDefault = rentState.term === 60 && rentState.down === 0;
-    $$(".rcard").forEach(function (card) {
-      var seg = card.getAttribute("data-seg");
-      var show = rentState.seg === "all" || seg === rentState.seg;
-      card.classList.toggle("is-hidden", !show);
+    var q = rentState.q.trim().toLowerCase();
+    var cards = $$(".rcard");
+    var matched = 0, shown = 0;
+
+    cards.forEach(function (card) {
+      var ok = rentMatches(card, q);
+      var visible = false;
+      if (ok) {
+        matched++;
+        if (rentState.brand !== "all" || q !== "" || rentState.expanded || matched <= RENT_POPULAR_LIMIT) visible = true;
+      }
+      if (visible) shown++;
+      card.classList.toggle("is-hidden", !visible);
 
       var base = Number(card.getAttribute("data-base"));
       var target = isDefault ? base : Math.round((base * TERM_FACTOR[rentState.term] * DOWN_FACTOR[rentState.down]) / 100) * 100;
@@ -173,15 +196,26 @@
     var badge = document.getElementById("rmode-badge");
     var text = document.getElementById("rmode-text");
     if (badge) {
-      badge.textContent = isDefault ? "기준 조건" : "조건별 예상 참고치";
+      badge.textContent = isDefault ? "참고 예시 금액" : "조건별 예상 참고치";
       badge.classList.toggle("is-est", !isDefault);
     }
     if (text) {
       text.textContent = isDefault
-        ? "60개월 · 초기비용 0% — 공개 참고값 기준"
-        : rentState.term + "개월 · " + (rentState.down === 0 ? "초기비용 0% 무보증" : "초기비용 30% 선납") + " — 공개 참고값을 단순 환산한 예상치";
+        ? "60개월 · 초기비용 0% — 참고 예시 금액 (공식 출고가 기준 · 신용/약정/실시간 조건에 따라 변동)"
+        : rentState.term + "개월 · " + (rentState.down === 0 ? "초기비용 0% 무보증" : "초기비용 30% 선납") + " — 공식 출고가 기준 예상치 · 단순 환산";
+    }
+    var countEl = document.getElementById("rmode-count");
+    if (countEl) {
+      countEl.textContent = matched === cards.length
+        ? "전체 " + cards.length + "종"
+        : "조건 충족 " + matched + "종 · 표시 " + shown + "종";
     }
 
+    $$(".btab[data-brand]").forEach(function (btn) {
+      var on = btn.getAttribute("data-brand") === rentState.brand;
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-selected", String(on));
+    });
     $$(".chip[data-seg]").forEach(function (btn) {
       var on = btn.getAttribute("data-seg") === rentState.seg;
       btn.classList.toggle("is-on", on);
@@ -193,12 +227,32 @@
     $$("[data-down]").forEach(function (btn) {
       btn.setAttribute("aria-pressed", String(Number(btn.getAttribute("data-down")) === rentState.down));
     });
+
+    var more = document.getElementById("rent-more");
+    if (more) {
+      var canExpand = rentState.brand === "all" && q === "" && matched > RENT_POPULAR_LIMIT;
+      more.hidden = !canExpand;
+      more.textContent = rentState.expanded ? "접기" : "더 보기 (전체 " + matched + "종)";
+      more.setAttribute("aria-expanded", String(rentState.expanded));
+    }
+    var empty = document.getElementById("rent-empty");
+    if (empty) empty.hidden = matched !== 0;
+    var clearBtn = document.getElementById("rent-search-clear");
+    if (clearBtn) clearBtn.hidden = rentState.q === "";
   }
 
   function initRent() {
+    $$(".btab[data-brand]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        rentState.brand = btn.getAttribute("data-brand");
+        rentState.expanded = false;
+        applyRent();
+      });
+    });
     $$(".chip[data-seg]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         rentState.seg = btn.getAttribute("data-seg");
+        rentState.expanded = false;
         applyRent();
       });
     });
@@ -214,6 +268,29 @@
         applyRent();
       });
     });
+    var qInput = document.getElementById("rent-search");
+    var qClear = document.getElementById("rent-search-clear");
+    if (qInput) {
+      qInput.addEventListener("input", function () {
+        rentState.q = qInput.value || "";
+        rentState.expanded = false;
+        applyRent();
+      });
+    }
+    if (qClear) {
+      qClear.addEventListener("click", function () {
+        if (qInput) { qInput.value = ""; qInput.focus(); }
+        rentState.q = "";
+        applyRent();
+      });
+    }
+    var moreBtn = document.getElementById("rent-more");
+    if (moreBtn) {
+      moreBtn.addEventListener("click", function () {
+        rentState.expanded = !rentState.expanded;
+        applyRent();
+      });
+    }
     applyRent();
   }
 

@@ -455,6 +455,46 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .rnote { margin-top: 22px; font-size: 12px; line-height: 1.7; color: var(--muted-2); }
 .rnote b { color: #B9C7DD; font-weight: 700; }
 
+/* ---------- Brand tabs · search · more (55-car lineup) ---------- */
+.brandbar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.btab {
+  display: inline-flex; align-items: center; gap: 6px; flex: 0 0 auto; white-space: nowrap;
+  padding: 9px 15px; border-radius: 999px; font-size: 13.5px; font-weight: 800;
+  color: #B9C7DD; background: rgba(4, 12, 24, 0.6); border: 1px solid var(--line-2); transition: all 0.2s ease;
+}
+.btab:hover { color: #fff; border-color: rgba(124, 178, 255, 0.5); }
+.btab.is-on { background: linear-gradient(180deg, #3B82F6, #2563EB); border-color: #3B82F6; color: #fff; box-shadow: 0 6px 18px rgba(37, 99, 235, 0.4); }
+.btab .bcnt { font-size: 11px; font-weight: 800; opacity: 0.72; }
+.fgroup-search { flex: 1 1 260px; }
+.fsearch { position: relative; flex: 1; min-width: 200px; max-width: 320px; }
+.fsearch input {
+  width: 100%; padding: 9px 34px 9px 14px; border-radius: 999px; font-size: 13.5px; font-weight: 600;
+  color: #E9F0FB; background: rgba(4, 12, 24, 0.72); border: 1px solid var(--line-2); outline: none; transition: border-color 0.2s ease;
+}
+.fsearch input::placeholder { color: #7E90AC; font-weight: 500; }
+.fsearch input:focus { border-color: rgba(96, 165, 250, 0.75); }
+.fsearch input::-webkit-search-cancel-button { -webkit-appearance: none; }
+.fclear {
+  position: absolute; right: 6px; top: 50%; transform: translateY(-50%); width: 24px; height: 24px;
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
+  font-size: 16px; line-height: 1; color: #B9C7DD; background: rgba(255, 255, 255, 0.08);
+}
+.fclear:hover { color: #fff; background: rgba(255, 255, 255, 0.16); }
+.fclear[hidden] { display: none; }
+.rmode-count { margin-left: auto; font-size: 12.5px; font-weight: 700; color: var(--muted-2); white-space: nowrap; }
+.rbrand { margin-bottom: 3px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.06em; color: #6EA3FF; }
+.rcard { cursor: pointer; }
+.rmore-wrap { display: flex; justify-content: center; margin-top: 24px; }
+.rmore { padding: 12px 26px; font-weight: 800; }
+.rmore[hidden] { display: none; }
+.rempty { margin-top: 26px; padding: 28px 16px; text-align: center; font-size: 14px; color: var(--muted); border: 1px dashed var(--line-2); border-radius: 16px; }
+.rempty[hidden] { display: none; }
+.rcredit { margin-top: 16px; font-size: 12px; line-height: 1.7; color: var(--muted-2); }
+.rcredit summary { cursor: pointer; font-weight: 700; color: #8FA6C6; }
+.rcredit p { margin-top: 8px; }
+.rcredit ul { margin-top: 8px; display: grid; gap: 3px; }
+.rcredit li { word-break: keep-all; }
+
 /* ---------- Accident cards ---------- */
 .acards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .acard {
@@ -702,6 +742,12 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .formcard { border-radius: 20px; }
   .filterbar { padding: 14px; }
   .fgroup { width: 100%; justify-content: space-between; }
+  .fgroup-search { justify-content: flex-start; flex-wrap: nowrap; }
+  .fsearch { max-width: none; min-width: 0; flex: 1; }
+  .brandbar { flex-wrap: nowrap; overflow-x: auto; margin-inline: -16px; padding: 2px 16px 8px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .brandbar::-webkit-scrollbar { display: none; }
+  .rmode { flex-wrap: wrap; }
+  .rmode-count { margin-left: 0; width: 100%; }
   .seg { flex: 1; }
   .seg button { flex: 1; padding: 8px 6px; }
   .shead-row { align-items: flex-start; }
