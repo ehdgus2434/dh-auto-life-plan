@@ -1,0 +1,1150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>DH오토&amp;라이프 플랜 — 한 번의 견적으로, 자동차부터 라이프까지</title>
+  <meta name="description" content="DH오토&amp;라이프 플랜 — 전 브랜드 신차 · 장기렌트·리스 · 중고차 · 사고대차 · 가전렌탈·상조 원스톱 플랜. 한 번의 견적으로 조건까지 맞춰보세요.">
+  <meta name="theme-color" content="#050A14">
+  <link rel="canonical" href="https://dh-auto-life-plan.vercel.app/">
+
+  <!-- Open Graph / 카카오톡 공유 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="DH오토&amp;라이프 플랜">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="DH오토&amp;라이프 플랜 — 한 번의 견적으로, 자동차부터 라이프까지">
+  <meta property="og:description" content="전 브랜드 신차 · 장기렌트·리스 · 중고차 · 사고대차 · 가전렌탈·상조 원스톱 플랜">
+  <meta property="og:url" content="https://dh-auto-life-plan.vercel.app/">
+  <meta property="og:image" content="https://dh-auto-life-plan.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="DH오토&amp;라이프 플랜 — 신차 · 장기렌트 · 중고차 · 사고대차 · 라이프">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DH오토&amp;라이프 플랜 — 한 번의 견적으로, 자동차부터 라이프까지">
+  <meta name="twitter:description" content="전 브랜드 신차 · 장기렌트·리스 · 중고차 · 사고대차 · 가전렌탈·상조 원스톱 플랜">
+  <meta name="twitter:image" content="https://dh-auto-life-plan.vercel.app/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "DH오토&라이프 플랜",
+    "url": "https://dh-auto-life-plan.vercel.app/",
+    "description": "전 브랜드 신차 · 장기렌트·리스 · 중고차 · 사고대차 · 가전렌탈·상조 원스톱 플랜",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "중구 명륜로 39, 1층 108호(남산동, 신한빌딩)",
+      "addressLocality": "대구광역시",
+      "addressCountry": "KR"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <!-- ==================== 상단 고정 헤더 ==================== -->
+  <header class="hd" id="hd">
+    <div class="hd-in">
+      <a class="brand" href="#home" aria-label="DH오토&라이프 플랜 홈">
+        <span class="brand-mark" aria-hidden="true">DH</span>
+        <span class="brand-txt">
+          <b>DH오토&amp;라이프</b>
+          <small>신차영업부 · 장기렌트·리스 · 중고차 · 사고대차 · 라이프 · 지사·파트너</small>
+        </span>
+      </a>
+
+      <nav class="gnav" aria-label="주요 메뉴">
+        <a href="#home" data-nav="home">홈</a>
+        <a href="#newcar" data-nav="newcar">신차영업부</a>
+        <a href="#rent" data-nav="rent">장기렌트·리스</a>
+        <a href="#used" data-nav="used">중고차</a>
+        <a href="#accident" data-nav="accident">사고대차</a>
+        <a href="#life" data-nav="life">라이프</a>
+        <a href="#partner" data-nav="partner">지사·파트너</a>
+      </nav>
+
+      <div class="hd-act">
+        <button class="btn btn-blue hd-cta" type="button" data-quote-open>빠른 견적 신청</button>
+        <button class="hamb" type="button" id="hamb" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mnav" id="mnav" hidden>
+      <nav class="mnav-list" aria-label="모바일 메뉴">
+        <a href="#home" data-nav="home"><span>01</span>홈</a>
+        <a href="#newcar" data-nav="newcar"><span>02</span>신차영업부</a>
+        <a href="#rent" data-nav="rent"><span>03</span>장기렌트·리스</a>
+        <a href="#used" data-nav="used"><span>04</span>중고차사업부</a>
+        <a href="#accident" data-nav="accident"><span>05</span>사고대차사업부</a>
+        <a href="#life" data-nav="life"><span>06</span>라이프사업부</a>
+        <a href="#partner" data-nav="partner"><span>07</span>지사·파트너</a>
+      </nav>
+      <button class="btn btn-blue btn-lg mnav-cta" type="button" data-quote-open>빠른 견적 신청 <i>›</i></button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ====================================================================
+         HOME
+         ==================================================================== -->
+    <section class="view" data-view="home" id="v-home">
+
+      <!-- 히어로 -->
+      <section class="hero hero-home">
+        <div class="hero-media">
+          <img src="assets/hero-car.webp" alt="다크 스튜디오 조명 아래 프리미엄 SUV" width="1344" height="756" fetchpriority="high" decoding="async">
+        </div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="wrap hero-copy">
+          <p class="eyebrow"><i aria-hidden="true"></i>AUTO &amp; LIFE TOTAL PLAN</p>
+          <h1>한 번의 견적으로,<br><em>자동차부터 라이프까지.</em></h1>
+          <p class="hero-sub">전 브랜드 신차 · 장기렌트·리스 · 중고차 · 사고대차 · 가전렌탈·상조 원스톱 플랜</p>
+          <div class="hero-cta">
+            <button class="btn btn-blue btn-lg" type="button" data-quote-open>빠른 견적 신청 <i>›</i></button>
+            <a class="btn btn-ghost btn-lg" href="#rent">장기렌트 라인업 보기</a>
+          </div>
+          <ul class="hero-tags" aria-label="핵심 안내">
+            <li>국산·수입 전 브랜드</li>
+            <li>전국 어디서나</li>
+            <li>전담 매니저 1:1</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 플로팅 빠른 견적 신청 바 -->
+      <section class="quickbar-wrap" aria-label="빠른 견적 신청">
+        <div class="wrap">
+          <form class="quickbar" id="quickbar" novalidate>
+            <div class="qb-title">
+              <span class="qb-bolt" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 10H13z"/></svg>
+              </span>
+              <span><b>빠른 견적</b><small>30초면 충분합니다</small></span>
+            </div>
+            <div class="qb-field qb-sel">
+              <label class="sr" for="qb-dept">상담 분야</label>
+              <select id="qb-dept" required aria-label="상담 분야">
+                <option value="">상담 분야 선택</option>
+                <option value="newcar">신차영업부</option>
+                <option value="rent">장기렌트·리스</option>
+                <option value="used">중고차사업부</option>
+                <option value="accident">사고대차사업부</option>
+                <option value="life">라이프사업부</option>
+                <option value="partner">지사·파트너</option>
+              </select>
+            </div>
+            <div class="qb-field qb-msg">
+              <label class="sr" for="qb-msg">차종·문의</label>
+              <input id="qb-msg" type="text" placeholder="차종 · 문의 (예: 쏘렌토 HEV 60개월)" autocomplete="off">
+            </div>
+            <div class="qb-field qb-tel">
+              <label class="sr" for="qb-phone">연락처</label>
+              <input id="qb-phone" type="tel" inputmode="tel" placeholder="연락처 (예: 010-0000-0000)" autocomplete="tel" required>
+            </div>
+            <button class="btn btn-blue qb-btn" type="submit">즉시 견적 받기 <i>→</i></button>
+            <p class="qb-err" id="qb-err" role="alert" hidden></p>
+          </form>
+        </div>
+      </section>
+
+      <!-- 5개 사업부 매거진 그리드 -->
+      <section class="sec sec-div" aria-labelledby="h-div">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>BUSINESS UNITS</p>
+            <h2 id="h-div">5개 사업부, 하나의 창구로</h2>
+            <p class="sdesc">신차부터 라이프까지 — 필요한 것만 골라도, 한 번의 견적으로 연결됩니다.</p>
+          </div>
+          <div class="divgrid">
+            <a class="divcard divcard-lg" href="#newcar">
+              <img src="assets/div-newcar.webp" alt="전시장에서 새 차 열쇠를 건네는 모습" width="1344" height="756" loading="lazy" decoding="async">
+              <span class="dshade" aria-hidden="true"></span>
+              <span class="dnum" aria-hidden="true">01</span>
+              <span class="dbody">
+                <span class="dlabel">신차영업부</span>
+                <strong>국산·수입 전 브랜드<br>담당 매니저 즉시 연결</strong>
+                <span class="dcta">바로가기 <i>→</i></span>
+              </span>
+            </a>
+            <a class="divcard divcard-lg" href="#rent">
+              <img src="assets/div-lease.webp" alt="해안 도로를 달리는 화이트 SUV" width="1344" height="756" loading="lazy" decoding="async">
+              <span class="dshade" aria-hidden="true"></span>
+              <span class="dnum" aria-hidden="true">02</span>
+              <span class="dbody">
+                <span class="dlabel">신차 장기렌트·리스</span>
+                <strong>차종부터 조건까지<br>월 납입료 한눈에 비교</strong>
+                <span class="dcta">바로가기 <i>→</i></span>
+              </span>
+            </a>
+            <a class="divcard" href="#used">
+              <img src="assets/div-usedcar.webp" alt="실내 주차장에서 차량 외관을 점검하는 모습" width="1344" height="756" loading="lazy" decoding="async">
+              <span class="dshade" aria-hidden="true"></span>
+              <span class="dnum" aria-hidden="true">03</span>
+              <span class="dbody">
+                <span class="dlabel">중고차사업부</span>
+                <strong>내 차 최고가 비교 매입<br>선별 매물 · 신차 대차</strong>
+                <span class="dcta">바로가기 <i>→</i></span>
+              </span>
+            </a>
+            <a class="divcard" href="#accident">
+              <img src="assets/div-accident.webp" alt="도심 도로변에 대기 중인 세단" width="1344" height="756" loading="lazy" decoding="async">
+              <span class="dshade" aria-hidden="true"></span>
+              <span class="dnum" aria-hidden="true">04</span>
+              <span class="dbody">
+                <span class="dlabel">사고대차사업부</span>
+                <strong>사고 접수 즉시 배차<br>대차부터 보험 처리까지</strong>
+                <span class="dcta">바로가기 <i>→</i></span>
+              </span>
+            </a>
+            <a class="divcard" href="#life">
+              <img src="assets/div-life.webp" alt="밝은 아파트 거실의 가전과 인테리어" width="1344" height="756" loading="lazy" decoding="async">
+              <span class="dshade" aria-hidden="true"></span>
+              <span class="dnum" aria-hidden="true">05</span>
+              <span class="dbody">
+                <span class="dlabel">라이프사업부</span>
+                <strong>정수기 · TV · 가전렌탈<br>상조까지 한 곳에서</strong>
+                <span class="dcta">바로가기 <i>→</i></span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 인기 장기렌트·리스 라인업 미리보기 -->
+      <section class="sec sec-rentprev" aria-labelledby="h-prev">
+        <div class="wrap">
+          <div class="shead shead-row">
+            <div>
+              <p class="eyebrow"><i aria-hidden="true"></i>RENT · LEASE LINEUP</p>
+              <h2 id="h-prev">지금 인기 있는 장기렌트·리스</h2>
+              <p class="sdesc">60개월 · 초기비용 0% 기준 참고 월 납입료입니다.</p>
+            </div>
+            <a class="btn btn-outline" href="#rent">라인업 전체·조건 비교 <i>→</i></a>
+          </div>
+          <div class="prev-grid">
+            <a class="car-card" href="#rent" data-preview-car="쏘렌토 HEV">
+              <span class="cc-media"><img src="assets/cars/rent-sorento.jpg" alt="기아 쏘렌토 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">SUV</em></span>
+              <span class="cc-body">
+                <strong>쏘렌토 HEV</strong>
+                <small>1.6 하이브리드 2WD · 5인승 프레스티지</small>
+                <span class="cc-price"><span>월</span> <b>47만 5,300</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+            <a class="car-card" href="#rent" data-preview-car="카니발 HEV">
+              <span class="cc-media"><img src="assets/cars/rent-carnival.jpg" alt="기아 카니발 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">SUV · RV</em></span>
+              <span class="cc-body">
+                <strong>카니발 HEV</strong>
+                <small>1.6 하이브리드 · 9인승 프레스티지</small>
+                <span class="cc-price"><span>월</span> <b>55만 1,210</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+            <a class="car-card" href="#rent" data-preview-car="그랜저 HEV">
+              <span class="cc-media"><img src="assets/cars/rent-grandeur.jpg" alt="더 뉴 그랜저 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">세단</em></span>
+              <span class="cc-body">
+                <strong>그랜저 HEV</strong>
+                <small>1.6 하이브리드 · 프리미엄</small>
+                <span class="cc-price"><span>월</span> <b>59만 2,000</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+            <a class="car-card" href="#rent" data-preview-car="아반떼">
+              <span class="cc-media"><img src="assets/cars/rent-avante.jpg" alt="디 올 뉴 아반떼 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">세단</em></span>
+              <span class="cc-body">
+                <strong>아반떼</strong>
+                <small>2.0 가솔린 · 모던</small>
+                <span class="cc-price"><span>월</span> <b>34만 6,995</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+            <a class="car-card" href="#rent" data-preview-car="G80">
+              <span class="cc-media"><img src="assets/cars/rent-g80.jpg" alt="제네시스 G80 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">세단</em></span>
+              <span class="cc-body">
+                <strong>G80</strong>
+                <small>2.5 터보 2WD</small>
+                <span class="cc-price"><span>월</span> <b>84만 6,600</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+            <a class="car-card" href="#rent" data-preview-car="K8 HEV">
+              <span class="cc-media"><img src="assets/cars/rent-k8.jpg" alt="기아 K8 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><em class="cc-tag">세단</em></span>
+              <span class="cc-body">
+                <strong>K8 HEV</strong>
+                <small>1.6 하이브리드 · 노블레스 라이트</small>
+                <span class="cc-price"><span>월</span> <b>54만 3,200</b><em>원~</em></span>
+                <span class="cc-cond">60개월 · 초기비용 0% 기준</span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 신뢰 3포인트 -->
+      <section class="sec sec-trust" aria-labelledby="h-trust">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>WHY DH</p>
+            <h2 id="h-trust">왜 DH오토&amp;라이프 플랜인가</h2>
+          </div>
+          <div class="trust-grid">
+            <article class="trust-card">
+              <span class="tnum" aria-hidden="true">01</span>
+              <h3>통합 창구</h3>
+              <p>신차·장기렌트·리스·중고차·사고대차·라이프까지, 한 번의 견적으로 연결합니다.</p>
+            </article>
+            <article class="trust-card">
+              <span class="tnum" aria-hidden="true">02</span>
+              <h3>전담 매니저 1:1</h3>
+              <p>분야를 선택하면 해당 사업부 담당 매니저가 직접 연락드립니다.</p>
+            </article>
+            <article class="trust-card">
+              <span class="tnum" aria-hidden="true">03</span>
+              <h3>투명한 조건</h3>
+              <p>계약 전 최종 조건과 월 납입료를 반드시 확인한 뒤 진행합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 프로세스 01~04 -->
+      <section class="sec sec-process" aria-labelledby="h-process">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>PROCESS</p>
+            <h2 id="h-process">견적부터 출고까지, 4단계면 충분합니다</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <h3>견적 신청</h3>
+              <p>분야와 차종, 연락처를 남기면 담당 매니저가 바로 연락드립니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <h3>조건 비교 · 설계</h3>
+              <p>차종·기간·초기비용·예산에 맞춰 조건을 비교하고 설계합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <h3>계약 · 서류</h3>
+              <p>최종 조건과 금액을 확인한 뒤 계약과 필요 서류를 진행합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <h3>출고 · 등록 · 사후 케어</h3>
+              <p>출고와 등록을 마치고 이후 사후 안내까지 이어드립니다.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- ====================================================================
+         NEWCAR — 01 신차영업부
+         ==================================================================== -->
+    <section class="view" data-view="newcar" id="v-newcar" hidden>
+      <section class="phero">
+        <div class="phero-media"><img src="assets/div-newcar.webp" alt="전시장에서 새 차 열쇠를 건네는 모습" width="1344" height="756" fetchpriority="high" decoding="async"></div>
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>01 신차영업부</p>
+          <h1>국산·수입 전 브랜드,<br>담당 매니저 즉시 연결.</h1>
+          <p class="phero-sub">발품도, 중복 상담도 필요 없습니다. 한 번의 문의로 브랜드별 최신 조건과 출고 일정까지 비교해 드립니다.</p>
+          <ul class="chips" aria-label="신차영업부 핵심 안내">
+            <li>전 브랜드 비교</li>
+            <li>전담 매니저 1:1</li>
+            <li>출고·등록·사후관리</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec sec-feature" aria-labelledby="h-nc-feature">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>NEW CAR SERVICE</p>
+            <h2 id="h-nc-feature">발품 없이, 한 번의 문의로 끝내는 신차 상담</h2>
+            <p class="sdesc">브랜드별 전담 매니저 연결부터 출고·등록·사후 케어까지 한 번의 상담으로 정리해 드립니다.</p>
+          </div>
+          <div class="icards icards-4">
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">01</span>
+              <h3>브랜드별 전담 매니저 즉시 연결</h3>
+              <p>국산·수입 각 브랜드의 전담 매니저가 최신 조건과 출고 일정을 확인합니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">02</span>
+              <h3>한 번의 문의로 동시 비교</h3>
+              <p>여러 브랜드·트림·조건을 같은 기준으로 나란히 비교해 드립니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">03</span>
+              <h3>계약부터 출고·등록까지 원스톱</h3>
+              <p>차종 선정, 조건 비교, 계약·서류, 출고·등록을 담당 매니저가 순서대로 진행합니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">04</span>
+              <h3>출고 후 사후관리</h3>
+              <p>출고 후 초기 점검과 정비·보험·용품 안내가 필요할 때 전담 창구로 연결합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-steps" aria-labelledby="h-nc-step">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>PROCESS</p>
+            <h2 id="h-nc-step">신차 출고, 4단계로 진행됩니다</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <h3>상담 접수 · 차종 선정</h3>
+              <p>희망 차종과 예산을 남겨 주시면 브랜드별 전담 매니저를 연결합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <h3>조건 비교 · 견적 안내</h3>
+              <p>여러 브랜드·트림·출고 조건을 같은 기준으로 비교해 안내합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <h3>계약 · 서류 진행</h3>
+              <p>최종 조건과 필요 서류를 확인하고 계약을 진행합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <h3>출고 · 등록 · 사후 안내</h3>
+              <p>출고와 등록 절차를 마치고 사후 케어까지 이어드립니다.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="newcar-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="newcar"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         RENT — 02 신차 장기렌트·리스
+         ==================================================================== -->
+    <section class="view" data-view="rent" id="v-rent" hidden>
+      <section class="phero">
+        <div class="phero-media"><img src="assets/div-lease.webp" alt="해안 도로를 달리는 화이트 SUV" width="1344" height="756" fetchpriority="high" decoding="async"></div>
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>02 신차 장기렌트·리스</p>
+          <h1>장기렌트·리스,<br>차종부터 조건까지 한 번에.</h1>
+          <p class="phero-sub">국산·수입 전 차종 — 36·48·60개월, 초기비용 0%부터. 조건을 바꾸면 예상 월 납입료가 바로 바뀝니다.</p>
+          <ul class="chips" aria-label="장기렌트·리스 핵심 안내">
+            <li>36 · 48 · 60개월</li>
+            <li>0% 무보증 · 30% 선납</li>
+            <li>전담 매니저 1:1</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec sec-rentcars" id="rent-cars" aria-labelledby="h-rentcars">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>LINEUP · 6 CARS</p>
+            <h2 id="h-rentcars">인기 차종 6종, 조건을 바꿔 바로 비교하세요</h2>
+            <p class="sdesc">기간과 초기비용을 선택하면 예상 월 납입료가 실시간으로 다시 계산됩니다.</p>
+          </div>
+
+          <div class="filterbar" role="group" aria-label="차종 및 조건 선택">
+            <div class="fgroup" role="group" aria-label="차종 필터">
+              <span class="flabel">차종</span>
+              <div class="fchips">
+                <button type="button" class="chip is-on" data-seg="all" aria-pressed="true">전체</button>
+                <button type="button" class="chip" data-seg="suv" aria-pressed="false">SUV</button>
+                <button type="button" class="chip" data-seg="sedan" aria-pressed="false">세단</button>
+              </div>
+            </div>
+            <div class="fgroup" role="group" aria-label="약정 기간 선택">
+              <span class="flabel">약정 기간</span>
+              <div class="seg">
+                <button type="button" data-term="36" aria-pressed="false">36개월</button>
+                <button type="button" data-term="48" aria-pressed="false">48개월</button>
+                <button type="button" data-term="60" aria-pressed="true">60개월</button>
+              </div>
+            </div>
+            <div class="fgroup" role="group" aria-label="초기비용 선택">
+              <span class="flabel">초기비용</span>
+              <div class="seg">
+                <button type="button" data-down="0" aria-pressed="true">0% 무보증</button>
+                <button type="button" data-down="30" aria-pressed="false">30% 선납</button>
+              </div>
+            </div>
+          </div>
+
+          <p class="rmode" id="rmode" aria-live="polite">
+            <span class="rmode-badge" id="rmode-badge">기준 조건</span>
+            <span id="rmode-text">60개월 · 초기비용 0% — 공개 참고값 기준</span>
+          </p>
+
+          <div class="rcards" id="rent-cards">
+
+            <article class="rcard" data-car="쏘렌토 HEV" data-seg="suv" data-base="475300">
+              <figure class="rmedia"><img src="assets/cars/rent-sorento.jpg" alt="기아 쏘렌토 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">SUV</figcaption></figure>
+              <div class="rbody">
+                <h3>쏘렌토 HEV</h3>
+                <p class="rtrim">1.6 하이브리드 2WD · 5인승 프레스티지</p>
+                <p class="rprice"><span>월</span> <b data-price>47만 5,300</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+            <article class="rcard" data-car="카니발 HEV" data-seg="suv" data-base="551210">
+              <figure class="rmedia"><img src="assets/cars/rent-carnival.jpg" alt="기아 카니발 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">SUV · RV</figcaption></figure>
+              <div class="rbody">
+                <h3>카니발 HEV</h3>
+                <p class="rtrim">1.6 하이브리드 · 9인승 프레스티지</p>
+                <p class="rprice"><span>월</span> <b data-price>55만 1,210</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+            <article class="rcard" data-car="그랜저 HEV" data-seg="sedan" data-base="592000">
+              <figure class="rmedia"><img src="assets/cars/rent-grandeur.jpg" alt="더 뉴 그랜저 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">세단</figcaption></figure>
+              <div class="rbody">
+                <h3>그랜저 HEV</h3>
+                <p class="rtrim">1.6 하이브리드 · 프리미엄</p>
+                <p class="rprice"><span>월</span> <b data-price>59만 2,000</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+            <article class="rcard" data-car="아반떼" data-seg="sedan" data-base="346995">
+              <figure class="rmedia"><img src="assets/cars/rent-avante.jpg" alt="디 올 뉴 아반떼 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">세단</figcaption></figure>
+              <div class="rbody">
+                <h3>아반떼</h3>
+                <p class="rtrim">2.0 가솔린 · 모던</p>
+                <p class="rprice"><span>월</span> <b data-price>34만 6,995</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+            <article class="rcard" data-car="G80" data-seg="sedan" data-base="846600">
+              <figure class="rmedia"><img src="assets/cars/rent-g80.jpg" alt="제네시스 G80 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">세단</figcaption></figure>
+              <div class="rbody">
+                <h3>G80</h3>
+                <p class="rtrim">2.5 터보 2WD</p>
+                <p class="rprice"><span>월</span> <b data-price>84만 6,600</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+            <article class="rcard" data-car="K8 HEV" data-seg="sedan" data-base="543200">
+              <figure class="rmedia"><img src="assets/cars/rent-k8.jpg" alt="기아 K8 공식 실차 사진" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="rtag">세단</figcaption></figure>
+              <div class="rbody">
+                <h3>K8 HEV</h3>
+                <p class="rtrim">1.6 하이브리드 · 노블레스 라이트</p>
+                <p class="rprice"><span>월</span> <b data-price>54만 3,200</b><em>원~</em></p>
+                <p class="rcond" data-cond>60개월 · 초기비용 0% 기준</p>
+                <button type="button" class="btn btn-soft rpick" data-rent-pick>맞춤 견적 신청 <i>→</i></button>
+              </div>
+            </article>
+
+          </div>
+          <p class="rnote">※ 60개월 · 초기비용 0% 금액은 시장 공개 참고값이며, 36·48개월 및 30% 선납 금액은 이를 기준으로 단순 환산한 <b>조건별 예상 참고치</b>입니다. 실제 월 납입료·보험·정비 포함 범위는 신용도·차량 옵션·제휴 금융사 조건에 따라 달라지며, 정확한 견적은 상담 후 안내드립니다.</p>
+        </div>
+      </section>
+
+      <section class="sec sec-feature" aria-labelledby="h-rent-point">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>CONDITION DESIGN</p>
+            <h2 id="h-rent-point">같은 차라도 조건 설계가 월 납입료를 바꿉니다</h2>
+          </div>
+          <div class="icards icards-3">
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">01</span>
+              <h3>약정 기간 설계</h3>
+              <p>36·48·60개월 중 예산과 보유 계획에 맞는 기간을 함께 고릅니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">02</span>
+              <h3>초기비용 설계</h3>
+              <p>초기비용 0% 무보증부터 30% 선납까지 월 납입료를 나란히 비교합니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">03</span>
+              <h3>보험·정비 포함 범위 확인</h3>
+              <p>상품별 보험과 정비 포함 범위를 꼼꼼히 확인해 안내합니다.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="rent-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="rent"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         USED — 03 중고차사업부
+         ==================================================================== -->
+    <section class="view" data-view="used" id="v-used" hidden>
+      <section class="phero">
+        <div class="phero-media"><img src="assets/div-usedcar.webp" alt="실내 주차장에서 차량 외관을 점검하는 모습" width="1344" height="756" fetchpriority="high" decoding="async"></div>
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>03 중고차사업부</p>
+          <h1>내 차 최고가 비교 매입,<br>검증된 선별 매물, 신차 대차까지.</h1>
+          <p class="phero-sub">타던 차의 가치를 제대로 인정받고, 새 차로 가는 가장 깔끔한 방법을 제안합니다.</p>
+          <ul class="chips" aria-label="중고차사업부 핵심 안내">
+            <li>비교 매입</li>
+            <li>선별 매물</li>
+            <li>신차 대차</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec sec-feature" aria-labelledby="h-used-cards">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>USED CAR SERVICE</p>
+            <h2 id="h-used-cards">내 차를 처분하는 방법도, 사는 방법도</h2>
+            <p class="sdesc">상황에 맞는 방법을 골라 상담해 주세요. 세 가지 모두 한 번에 문의하셔도 됩니다.</p>
+          </div>
+          <div class="icards icards-3 used-cards">
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">01</span>
+              <h3>내 차 최고가 비교 매입</h3>
+              <p>차량 상태와 시세를 확인해 주변 매입 조건과 비교합니다.</p>
+              <ul class="dlist">
+                <li>내 차를 정리하고 새 차를 알아보는 분</li>
+                <li>매입 조건을 비교해 보고 싶은 분</li>
+              </ul>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">02</span>
+              <h3>검증된 선별 매물</h3>
+              <p>꼼꼼하게 확인한 중고차 정보를 조건과 함께 안내합니다.</p>
+              <ul class="dlist">
+                <li>예산에 맞는 중고차를 찾는 분</li>
+                <li>구매 전 이력·상태를 확인하고 싶은 분</li>
+              </ul>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">03</span>
+              <h3>신차 대차</h3>
+              <p>타던 차를 정리하고 신차로 바꾸는 조건을 한 번에 상담합니다.</p>
+              <ul class="dlist">
+                <li>타던 차를 정리하고 신차로 가는 분</li>
+                <li>대차 조건을 한 번에 알고 싶은 분</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-steps" aria-labelledby="h-used-step">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>PROCESS</p>
+            <h2 id="h-used-step">접수부터 거래까지, 4단계로 진행됩니다</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <h3>차량 정보 접수</h3>
+              <p>차종·연식·주행거리 등 기본 정보를 남겨 주세요.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <h3>시세 확인 · 비교</h3>
+              <p>차량 상태와 시세를 확인해 매입 조건을 비교합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <h3>조건 협의</h3>
+              <p>매입·구매·대차 중 원하시는 방향으로 조건을 맞춥니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <h3>거래 · 대차 진행</h3>
+              <p>최종 조건을 확인한 뒤 거래와 신차 대차를 진행합니다.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="used-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="used"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         ACCIDENT — 04 사고대차사업부
+         ==================================================================== -->
+    <section class="view" data-view="accident" id="v-accident" hidden>
+      <section class="phero">
+        <div class="phero-media"><img src="assets/div-accident.webp" alt="도심 도로변에 대기 중인 세단" width="1344" height="756" fetchpriority="high" decoding="async"></div>
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>04 사고대차사업부</p>
+          <h1>사고 접수 즉시 배차,<br>대차부터 보험 처리까지 한 번에.</h1>
+          <p class="phero-sub">국산·수입 프리미엄 차량으로 사고 접수부터 반납까지 빠르게 챙깁니다.</p>
+          <ul class="chips" aria-label="사고대차사업부 핵심 안내">
+            <li>국산·수입 대차</li>
+            <li>보험 처리 안내</li>
+            <li>신속 배차</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec sec-accident-cars" id="accident-cars" aria-labelledby="h-acc-cars">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>RENTAL LINEUP</p>
+            <h2 id="h-acc-cars">사고대차, 이런 차종으로 빠르게</h2>
+            <p class="sdesc">원하는 차종을 선택하면 아래 상담 신청서의 ‘사고·희망 대차 차량’에 자동으로 입력됩니다.</p>
+          </div>
+          <div class="acards">
+            <article class="acard" data-car="벤츠 G바겐">
+              <figure class="amedia"><img src="assets/cars/acc-gwagen.jpg" alt="블랙 럭셔리 각진 SUV" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="atag">럭셔리 SUV</figcaption></figure>
+              <div class="abody">
+                <h3>벤츠 G바겐</h3>
+                <p>블랙 럭셔리 각진 SUV</p>
+                <span class="aavail">배차 가능 여부 · 상담 후 확인</span>
+                <button type="button" class="btn btn-soft" data-acc-pick>상담 신청하기 <i>→</i></button>
+              </div>
+            </article>
+            <article class="acard" data-car="테슬라">
+              <figure class="amedia"><img src="assets/cars/acc-tesla.jpg" alt="화이트 전기 세단" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="atag">전기 세단</figcaption></figure>
+              <div class="abody">
+                <h3>테슬라</h3>
+                <p>화이트 전기 세단</p>
+                <span class="aavail">배차 가능 여부 · 상담 후 확인</span>
+                <button type="button" class="btn btn-soft" data-acc-pick>상담 신청하기 <i>→</i></button>
+              </div>
+            </article>
+            <article class="acard" data-car="싼타페">
+              <figure class="amedia"><img src="assets/cars/acc-santafe.jpg" alt="실버 중형 SUV" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="atag">중형 SUV</figcaption></figure>
+              <div class="abody">
+                <h3>싼타페</h3>
+                <p>실버 중형 SUV · 온 가족용 대차</p>
+                <span class="aavail">배차 가능 여부 · 상담 후 확인</span>
+                <button type="button" class="btn btn-soft" data-acc-pick>상담 신청하기 <i>→</i></button>
+              </div>
+            </article>
+            <article class="acard" data-car="프리미엄 대형 세단">
+              <figure class="amedia"><img src="assets/cars/acc-sedan.jpg" alt="다크 그레이 프리미엄 대형 세단" width="1000" height="563" loading="lazy" decoding="async"><figcaption class="atag">프리미엄 세단</figcaption></figure>
+              <div class="abody">
+                <h3>프리미엄 대형 세단</h3>
+                <p>다크 그레이 대형 세단</p>
+                <span class="aavail">배차 가능 여부 · 상담 후 확인</span>
+                <button type="button" class="btn btn-soft" data-acc-pick>상담 신청하기 <i>→</i></button>
+              </div>
+            </article>
+          </div>
+          <p class="rnote">※ 표시된 차종은 대표 대차 차종 예시이며, 실제 배차 가능 차량과 대차 기간은 사고 상황·보험 처리 조건·차량 수급에 따라 달라집니다. 정확한 내용은 상담 후 안내드립니다.</p>
+        </div>
+      </section>
+
+      <section class="sec sec-steps" aria-labelledby="h-acc-step">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>FAST PROCESS</p>
+            <h2 id="h-acc-step">접수부터 반납까지, 4단계로 빠르게</h2>
+          </div>
+          <ol class="steps">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <h3>빠른 접수</h3>
+              <p>사고 차량과 희망 대차 차종, 지역을 남겨 주시면 바로 확인합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <h3>차량 배차</h3>
+              <p>사고 상황과 대차 기간에 맞는 국산·수입 차량을 안내합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <h3>보험 처리</h3>
+              <p>상대방 과실(보험대차)·자차·일반 여부에 맞춰 절차를 안내합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <h3>반납</h3>
+              <p>대차 기간과 반납 일정을 함께 확인하고 마무리합니다.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="accident-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="accident"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         LIFE — 05 라이프사업부
+         ==================================================================== -->
+    <section class="view" data-view="life" id="v-life" hidden>
+      <section class="phero">
+        <div class="phero-media"><img src="assets/div-life.webp" alt="밝은 아파트 거실의 가전과 인테리어" width="1344" height="756" fetchpriority="high" decoding="async"></div>
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>05 라이프사업부</p>
+          <h1>정수기·TV·가전렌탈부터 상조까지,<br>생활의 모든 플랜을 한 곳에서.</h1>
+          <p class="phero-sub">설치 공간과 가족 구성, 예산에 맞춰 제품과 플랜을 비교해 드립니다.</p>
+        </div>
+      </section>
+
+      <section class="sec sec-life" aria-labelledby="h-life">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>LIFE SERVICE</p>
+            <h2 id="h-life">정수기·TV·가전렌탈과 상조, 확실히 나눠서</h2>
+          </div>
+
+          <div class="ltabs" role="tablist" aria-label="라이프사업부 서비스 구분">
+            <button type="button" class="ltab" role="tab" id="ltab-rental" aria-selected="true" aria-controls="lpanel-rental" data-lifetab="rental">정수기 · TV · 가전렌탈</button>
+            <button type="button" class="ltab" role="tab" id="ltab-sangjo" aria-selected="false" aria-controls="lpanel-sangjo" data-lifetab="sangjo">상조</button>
+          </div>
+
+          <div class="lpanel" id="lpanel-rental" role="tabpanel" aria-labelledby="ltab-rental" data-lifepanel="rental">
+            <div class="icards icards-4 life-cards">
+              <article class="icard lcard" data-life-item="정수기" data-life-type="정수기·TV·가전렌탈">
+                <span class="icard-no" aria-hidden="true">01</span>
+                <h3>정수기</h3>
+                <p>얼음·냉온·직수 정수기 — 설치 공간과 사용 인원에 맞춰 제품과 월 렌탈 조건을 안내합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>이 품목 상담하기 <i>→</i></button>
+              </article>
+              <article class="icard lcard" data-life-item="TV · 영상가전" data-life-type="정수기·TV·가전렌탈">
+                <span class="icard-no" aria-hidden="true">02</span>
+                <h3>TV · 영상가전</h3>
+                <p>TV·사운드바·프로젝터 — 계약 기간과 화면 크기에 맞춘 렌탈 조건을 비교합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>이 품목 상담하기 <i>→</i></button>
+              </article>
+              <article class="icard lcard" data-life-item="생활 가전" data-life-type="정수기·TV·가전렌탈">
+                <span class="icard-no" aria-hidden="true">03</span>
+                <h3>생활 가전</h3>
+                <p>냉장고·세탁기·건조기·공기청정기 — 필요한 가전만 골라 렌탈 조건을 안내합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>이 품목 상담하기 <i>→</i></button>
+              </article>
+              <article class="icard lcard" data-life-item="주방 · 의류관리 가전" data-life-type="정수기·TV·가전렌탈">
+                <span class="icard-no" aria-hidden="true">04</span>
+                <h3>주방 · 의류관리 가전</h3>
+                <p>의류관리기·식기세척기·인덕션 — 설치 환경에 맞는 제품과 조건을 확인합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>이 품목 상담하기 <i>→</i></button>
+              </article>
+            </div>
+            <p class="rnote">※ 월 렌탈료는 제품·설치 환경·계약 조건에 따라 달라지며, 상담 후 정확히 안내드립니다.</p>
+          </div>
+
+          <div class="lpanel" id="lpanel-sangjo" role="tabpanel" aria-labelledby="ltab-sangjo" data-lifepanel="sangjo" hidden>
+            <div class="icards icards-3 life-cards">
+              <article class="icard lcard" data-life-item="가족 구성별 플랜" data-life-type="상조">
+                <span class="icard-no" aria-hidden="true">01</span>
+                <h3>가족 구성별 플랜</h3>
+                <p>가족 수와 예산에 맞는 상조 플랜을 나란히 비교합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>상담하기 <i>→</i></button>
+              </article>
+              <article class="icard lcard" data-life-item="장례 의전 · 용품" data-life-type="상조">
+                <span class="icard-no" aria-hidden="true">02</span>
+                <h3>장례 의전 · 용품</h3>
+                <p>장례 절차와 용품 구성, 포함 범위를 꼼꼼히 안내합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>상담하기 <i>→</i></button>
+              </article>
+              <article class="icard lcard" data-life-item="가입 · 상품 비교" data-life-type="상조">
+                <span class="icard-no" aria-hidden="true">03</span>
+                <h3>가입 · 상품 비교</h3>
+                <p>신규 가입과 기존 상품 비교 상담을 진행합니다.</p>
+                <button type="button" class="linkbtn" data-life-pick>상담하기 <i>→</i></button>
+              </article>
+            </div>
+            <p class="rnote">※ 상조 상품의 포함 범위와 납입 조건은 상담 후 안내드립니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="life-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="life"></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- ====================================================================
+         PARTNER — 지사 · 영업 파트너
+         ==================================================================== -->
+    <section class="view" data-view="partner" id="v-partner" hidden>
+      <section class="phero phero-plain">
+        <div class="phero-shade" aria-hidden="true"></div>
+        <div class="wrap phero-in">
+          <p class="eyebrow"><i aria-hidden="true"></i>PARTNER</p>
+          <h1>전국의 성장하는 파트너와 함께합니다.</h1>
+          <p class="phero-sub">신차부터 라이프까지 — 5개 사업부의 통합 영업 인프라로 지사장·본부장·영업 파트너의 시작을 함께합니다.</p>
+          <ul class="chips" aria-label="파트너 핵심 안내">
+            <li>지사장</li>
+            <li>본부장</li>
+            <li>영업 파트너</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="sec sec-feature" aria-labelledby="h-pt-infra">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>INFRASTRUCTURE</p>
+            <h2 id="h-pt-infra">5개 사업부 통합 영업 인프라</h2>
+            <p class="sdesc">한 사업부가 아니라, 다섯 개 사업부를 하나의 창구에서 운영합니다.</p>
+          </div>
+          <div class="infra-grid">
+            <article class="infra"><span>01</span><h3>신차영업부</h3><p>전 브랜드 신차 상담 · 출고</p></article>
+            <article class="infra"><span>02</span><h3>장기렌트·리스</h3><p>차종 · 기간 · 초기비용 조건 비교</p></article>
+            <article class="infra"><span>03</span><h3>중고차사업부</h3><p>비교 매입 · 선별 매물 · 신차 대차</p></article>
+            <article class="infra"><span>04</span><h3>사고대차사업부</h3><p>사고 접수 · 배차 · 보험 처리</p></article>
+            <article class="infra"><span>05</span><h3>라이프사업부</h3><p>정수기·TV·가전렌탈 · 상조</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="sec sec-steps" aria-labelledby="h-pt-type">
+        <div class="wrap">
+          <div class="shead">
+            <p class="eyebrow"><i aria-hidden="true"></i>PARTNER TYPE</p>
+            <h2 id="h-pt-type">지사장 · 본부장 · 영업 파트너</h2>
+          </div>
+          <div class="icards icards-3">
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">01</span>
+              <h3>지사장</h3>
+              <p>지역을 기반으로 지사를 운영하며 5개 사업부를 함께 다룹니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">02</span>
+              <h3>본부장</h3>
+              <p>지역 네트워크와 영업 조직을 함께 운영합니다.</p>
+            </article>
+            <article class="icard">
+              <span class="icard-no" aria-hidden="true">03</span>
+              <h3>영업 파트너</h3>
+              <p>경력과 관심 분야에 맞춰 활동 분야를 정합니다.</p>
+            </article>
+          </div>
+          <ol class="steps steps-mt">
+            <li class="step">
+              <span class="step-no" aria-hidden="true">01</span>
+              <h3>지원 접수</h3>
+              <p>활동 지역과 지원 유형을 남겨 주세요.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">02</span>
+              <h3>면담 · 조건 협의</h3>
+              <p>경력과 활동 분야에 맞춰 운영 조건을 함께 정합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">03</span>
+              <h3>교육 · 영업 세팅</h3>
+              <p>사업부별 상담 흐름과 영업 도구를 안내합니다.</p>
+            </li>
+            <li class="step">
+              <span class="step-no" aria-hidden="true">04</span>
+              <h3>영업 시작 · 운영 지원</h3>
+              <p>영업을 시작한 뒤에도 운영 지원을 이어갑니다.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="sec sec-form" id="partner-form">
+        <div class="wrap">
+          <div class="form-host" data-inline-form="partner"></div>
+        </div>
+      </section>
+    </section>
+
+  </main>
+
+  <!-- ==================== 공통 푸터 ==================== -->
+  <footer class="ft">
+    <div class="wrap">
+      <div class="ft-top">
+        <div class="ft-brand">
+          <a class="brand brand-ft" href="#home" aria-label="DH오토&라이프 플랜 홈">
+            <span class="brand-mark" aria-hidden="true">DH</span>
+            <span class="brand-txt"><b>DH오토&amp;라이프 플랜</b></span>
+          </a>
+          <p>신차부터 장기렌트·리스, 중고차, 사고대차, 가전렌탈·상조까지 — 한 번의 견적으로 연결하는 원스톱 플랜.</p>
+          <button class="btn btn-blue" type="button" data-quote-open>빠른 견적 신청 <i>→</i></button>
+        </div>
+        <div class="ft-col">
+          <h4>사업부</h4>
+          <a href="#newcar">01 신차영업부</a>
+          <a href="#rent">02 신차 장기렌트·리스</a>
+          <a href="#used">03 중고차사업부</a>
+          <a href="#accident">04 사고대차사업부</a>
+          <a href="#life">05 라이프사업부</a>
+          <a href="#partner">지사 · 영업 파트너</a>
+        </div>
+        <div class="ft-col">
+          <h4>고객 안내</h4>
+          <a href="#home">홈</a>
+          <button type="button" data-quote-open>빠른 견적 신청</button>
+          <button type="button" data-privacy-open>개인정보 처리방침</button>
+          <a href="#rent">장기렌트 조건 비교</a>
+          <a href="#accident">사고대차 차종</a>
+        </div>
+      </div>
+
+      <div class="ft-notes">
+        <p>※ 장기렌트·리스 월 납입료와 차량 정보는 조건별 참고 예시이며, 실제 견적과 배차 가능 차량은 상담 후 확정됩니다.</p>
+        <p>※ 모든 견적과 조건은 상담 시점의 제휴사·금융사 기준에 따라 달라질 수 있습니다. 계약금 등 입금은 회사가 공식 안내한 계좌로만 진행해 주세요.</p>
+      </div>
+
+      <div class="ft-biz">
+        <span><b>상호</b> (DH)오토&amp;라이프플랜</span>
+        <span><b>사업자등록번호</b> 798-08-02848</span>
+        <span><b>주소</b> 대구광역시 중구 명륜로 39, 1층 108호(남산동, 신한빌딩)</span>
+      </div>
+      <div class="ft-bot">
+        <span>© 2026 (DH)오토&amp;라이프플랜. All rights reserved.</span>
+        <span>DH오토&amp;라이프 플랜 — AUTO &amp; LIFE TOTAL PLAN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== 모바일 하단 앱 독 ==================== -->
+  <nav class="dock" aria-label="빠른 이동">
+    <a href="#home" data-dock="home">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+      <span>홈</span>
+    </a>
+    <a href="#newcar" data-dock="newcar">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16.5V11l1.8-4.2A2 2 0 0 1 7.6 5.5h8.8a2 2 0 0 1 1.8 1.3L20 11v5.5"/><path d="M3 16.5h18v2.2H3z"/><circle cx="7.2" cy="18.8" r="1.4"/><circle cx="16.8" cy="18.8" r="1.4"/><path d="M4.5 11h15"/></svg>
+      <span>신차</span>
+    </a>
+    <a href="#rent" data-dock="rent">
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4.2"/><path d="M11 12 19.5 3.5"/><path d="M17 6l3 3"/><path d="M14.5 8.5l2.2 2.2"/></svg>
+      <span>렌트</span>
+    </a>
+    <button type="button" data-quote-open>
+      <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5z"/><path d="M8 10.5h8M8 14h5"/></svg>
+      <span>견적신청</span>
+    </button>
+  </nav>
+
+  <!-- ==================== 빠른 견적 모달 ==================== -->
+  <dialog class="modal qmodal" id="quote-modal" aria-labelledby="qm-title">
+    <div class="modal-in">
+      <button class="modal-x" type="button" data-quote-close aria-label="닫기">✕</button>
+
+      <div id="qm-form-wrap">
+        <div class="modal-head">
+          <p class="eyebrow"><i aria-hidden="true"></i>QUICK QUOTE</p>
+          <h2 id="qm-title">빠른 견적 신청</h2>
+          <p class="modal-sub">상담 분야를 선택하시면 맞춤 질문으로 바뀝니다.</p>
+        </div>
+        <form class="qform" id="qm-form" novalidate>
+          <div class="field span-2">
+            <label for="qm-dept">상담 분야 <span class="req" aria-hidden="true">*</span></label>
+            <select id="qm-dept" data-qm-dept>
+              <option value="">상담 분야를 선택해 주세요</option>
+              <option value="newcar">01 신차영업부</option>
+              <option value="rent">02 신차 장기렌트·리스</option>
+              <option value="used">03 중고차사업부</option>
+              <option value="accident">04 사고대차사업부</option>
+              <option value="life">05 라이프사업부</option>
+              <option value="partner">지사 · 영업 파트너</option>
+            </select>
+            <p class="err" data-for="dept"></p>
+          </div>
+          <div class="qm-dyn" id="qm-dyn"></div>
+          <div class="fgrid">
+            <div class="field span-1">
+              <label for="qm-name">성함 <span class="req" aria-hidden="true">*</span></label>
+              <input id="qm-name" type="text" data-role="name" placeholder="성함을 입력해 주세요" autocomplete="name">
+              <p class="err" data-for="name"></p>
+            </div>
+            <div class="field span-1">
+              <label for="qm-phone">연락처 <span class="req" aria-hidden="true">*</span></label>
+              <input id="qm-phone" type="tel" inputmode="tel" data-role="phone" placeholder="010-0000-0000" autocomplete="tel">
+              <p class="err" data-for="phone"></p>
+            </div>
+            <div class="field span-2">
+              <label class="agree"><input type="checkbox" id="qm-consent" data-role="consent"><span>개인정보 수집·이용에 동의합니다.</span></label>
+              <button type="button" class="linkbtn" data-privacy-open>내용 보기</button>
+              <p class="err" data-for="consent"></p>
+            </div>
+          </div>
+          <button class="btn btn-blue btn-lg full" type="submit">견적 신청하기 <i>→</i></button>
+          <p class="fnote">입력하신 정보는 상담 응대 목적으로만 사용됩니다.</p>
+        </form>
+      </div>
+
+      <div class="receipt" id="qm-receipt" hidden>
+        <div class="rcpt-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        </div>
+        <p class="rcpt-kicker">RECEIVED</p>
+        <h2>견적 신청이 접수되었습니다</h2>
+        <p class="rcpt-sub">담당 매니저가 확인 후 순차적으로 연락드립니다.</p>
+        <div class="rcpt-id"><span>접수번호</span><b data-receipt-id>—</b></div>
+        <dl class="rcpt-list" data-receipt-list></dl>
+        <div class="rcpt-act">
+          <button class="btn btn-blue btn-lg full" type="button" data-quote-close>확인</button>
+          <button class="linkbtn quiet" type="button" data-receipt-copy>상담 내용 복사</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ==================== 개인정보 처리방침 모달 ==================== -->
+  <dialog class="modal pvmodal" id="privacy-modal" aria-labelledby="pv-title">
+    <div class="modal-in">
+      <button class="modal-x" type="button" data-privacy-close aria-label="닫기">✕</button>
+      <div class="modal-head">
+        <p class="eyebrow"><i aria-hidden="true"></i>PRIVACY</p>
+        <h2 id="pv-title">개인정보 수집·이용·제공 안내</h2>
+      </div>
+      <div class="pvbody">
+        <p>DH오토&amp;라이프 플랜(이하 “사이트”)은 이용자의 개인정보를 소중히 다루며, 아래와 같이 수집·이용·제공합니다.</p>
+        <h4>1. 수집하는 개인정보 항목</h4>
+        <p>성함, 연락처, 지역, 희망 차종·품목 및 문의 내용</p>
+        <h4>2. 수집·이용 목적</h4>
+        <p>상담 접수 및 응대, 분야별 담당 매니저 배정, 맞춤 조건 안내</p>
+        <h4>3. 개인정보의 제공</h4>
+        <p>상담 응대를 위해 선택하신 상담 분야의 담당 매니저에게 전달될 수 있으며, 법령에 근거한 경우를 제외하고 그 외 제3자에게는 제공하지 않습니다.</p>
+        <h4>4. 보유 및 이용 기간</h4>
+        <p>상담 완료 후 지체 없이 파기합니다. 다만, 관련 법령에 따라 보존이 필요한 경우 해당 법령이 정한 기간 동안 보관합니다.</p>
+        <h4>5. 동의 거부 권리</h4>
+        <p>이용자는 개인정보 수집·이용·제공 동의를 거부할 수 있으며, 동의하지 않는 경우 상담 신청이 제한될 수 있습니다.</p>
+        <h4>6. 열람·정정·삭제 요청</h4>
+        <p>본인의 개인정보에 대한 열람·정정·삭제는 상담을 통해 담당 매니저에게 요청하실 수 있습니다.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
